@@ -460,7 +460,7 @@
         "intro": "Nous pouvons collecter les données personnelles suivantes lorsque vous utilisez notre site web ou nous contactez :",
         "items": [
           "Nom et adresse e-mail (via le formulaire de contact)",
-          "Données d'utilisation et analytiques (via Google Analytics, uniquement avec votre consentement)",
+          "Données d'utilisation et analytiques (via Google Analytics et Microsoft Clarity, uniquement avec votre consentement)",
           "Adresse IP et informations sur le navigateur (collectées automatiquement)"
         ]
       },
@@ -476,7 +476,7 @@
       },
       {
         "heading": "4. Cookies",
-        "content": "Notre site web utilise des cookies pour améliorer votre expérience et analyser le trafic. Nous utilisons Google Analytics uniquement après que vous ayez donné votre consentement explicite via notre bannière de cookies. Vous pouvez retirer votre consentement à tout moment en effaçant les cookies de votre navigateur."
+        "content": "Notre site web utilise des cookies pour améliorer votre expérience et analyser le trafic. Nous utilisons Google Analytics et Microsoft Clarity (qui enregistre la manière dont les visiteurs utilisent le site : clics, défilement et navigation) uniquement après que vous ayez donné votre consentement explicite via notre bannière de cookies. Vous pouvez retirer votre consentement à tout moment en effaçant les cookies de votre navigateur."
       },
       {
         "heading": "5. Vos droits (RGPD)",

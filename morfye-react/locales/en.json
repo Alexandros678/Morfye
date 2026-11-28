@@ -460,7 +460,7 @@
         "intro": "We may collect the following personal data when you use our website or contact us:",
         "items": [
           "Name and email address (via contact form)",
-          "Usage data and analytics (via Google Analytics, only with your consent)",
+          "Usage data and analytics (via Google Analytics and Microsoft Clarity, only with your consent)",
           "IP address and browser information (collected automatically)"
         ]
       },
@@ -476,7 +476,7 @@
       },
       {
         "heading": "4. Cookies",
-        "content": "Our website uses cookies to enhance your experience and analyse traffic. We use Google Analytics only after you have given explicit consent via our cookie banner. You can withdraw consent at any time by clearing your browser cookies."
+        "content": "Our website uses cookies to enhance your experience and analyse traffic. We use Google Analytics and Microsoft Clarity (which records how visitors use the site: clicks, scrolling and navigation) only after you have given explicit consent via our cookie banner. You can withdraw consent at any time by clearing your browser cookies."
       },
       {
         "heading": "5. Your rights (GDPR)",

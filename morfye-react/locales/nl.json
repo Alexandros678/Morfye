@@ -460,7 +460,7 @@
         "intro": "We kunnen de volgende persoonsgegevens verzamelen wanneer u onze website gebruikt of contact met ons opneemt:",
         "items": [
           "Naam en e-mailadres (via contactformulier)",
-          "Gebruiksgegevens en analytics (via Google Analytics, alleen met uw toestemming)",
+          "Gebruiksgegevens en analytics (via Google Analytics en Microsoft Clarity, alleen met uw toestemming)",
           "IP-adres en browserinformatie (automatisch verzameld)"
         ]
       },
@@ -476,7 +476,7 @@
       },
       {
         "heading": "4. Cookies",
-        "content": "Onze website gebruikt cookies om uw ervaring te verbeteren en verkeer te analyseren. We gebruiken Google Analytics alleen nadat u expliciete toestemming heeft gegeven via onze cookiebanner. U kunt uw toestemming op elk moment intrekken door uw browsercookies te wissen."
+        "content": "Onze website gebruikt cookies om uw ervaring te verbeteren en verkeer te analyseren. We gebruiken Google Analytics en Microsoft Clarity (dat registreert hoe bezoekers de site gebruiken: klikken, scrollen en navigeren) alleen nadat u expliciete toestemming heeft gegeven via onze cookiebanner. U kunt uw toestemming op elk moment intrekken door uw browsercookies te wissen."
       },
       {
         "heading": "5. Uw rechten (AVG)",

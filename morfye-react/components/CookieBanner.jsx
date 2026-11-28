@@ -1,6 +1,18 @@
 import { useState, useEffect } from 'react'
 import { useLanguage } from '../contexts/LanguageContext'
 
+// Microsoft Clarity (heatmaps / session recordings): only loaded AFTER the visitor accepts cookies.
+const CLARITY_ID = 'zgasn3yhgo'
+function loadClarity() {
+  if (window.clarity || document.getElementById('clarity-script')) return
+  window.clarity = function () { (window.clarity.q = window.clarity.q || []).push(arguments) }
+  const s = document.createElement('script')
+  s.id = 'clarity-script'
+  s.async = true
+  s.src = 'https://www.clarity.ms/tag/' + CLARITY_ID
+  document.head.appendChild(s)
+}
+
 export default function CookieBanner() {
   const { t } = useLanguage()
   const [visible, setVisible] = useState(false)
@@ -11,6 +23,7 @@ export default function CookieBanner() {
       // Already accepted on a previous visit — grant GA immediately
       window.gtag?.('consent', 'update', { analytics_storage: 'granted', ad_storage: 'granted' })
       window.gtag?.('event', 'page_view')
+      loadClarity()
       return
     }
     if (consent === 'declined') return
@@ -23,6 +36,7 @@ export default function CookieBanner() {
     localStorage.setItem('cookie_consent', 'accepted')
     window.gtag?.('consent', 'update', { analytics_storage: 'granted', ad_storage: 'granted' })
     window.gtag?.('event', 'page_view')
+    loadClarity()
     setVisible(false)
   }
 
