@@ -1,5 +1,7 @@
 name: Deploy to GitHub Pages
 
+# The site is the static folder site/ (no build step).
+# The previous React site is still in morfye-react/ but is no longer published.
 on:
   push:
     branches: [main]
@@ -13,18 +15,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Install dependencies
-        run: cd morfye-react && npm ci
-
-      - name: Build
-        run: cd morfye-react && npm run build
-
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./morfye-react/out
+          publish_dir: ./site
