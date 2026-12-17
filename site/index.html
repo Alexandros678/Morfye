@@ -879,6 +879,13 @@ html:not(.js) .pc-step{display:flex}html:not(.js) .pc-top{display:none}
 @media(prefers-reduced-motion:reduce){.pc-step.pc-on,.pc-check svg{animation:none}.pc-bar i{transition:none}}
 .tile-h{color:inherit;text-decoration:none}.tile-h:hover{text-decoration:underline;text-underline-offset:.18em}
 .more-pages{margin-top:22px;font-size:.95rem;color:var(--soft)}.more-pages a{color:var(--ink)}
+.tile-learn{margin-bottom:0;background:none;color:var(--ink)}.tile-learn span{color:var(--or-ink)}.tile-learn:hover{text-decoration:underline;text-underline-offset:.2em}.tile-learn+.tile-link{margin-top:0}
+.dd{position:relative}.dd-b{font:inherit;font-size:.9rem;color:var(--soft);background:none;border:0;cursor:pointer;padding:6px 0}.dd-b:hover,.dd.open .dd-b{color:var(--ink)}
+.dd-p{position:absolute;top:100%;left:-18px;min-width:290px;margin-top:10px;background:#fffdf9;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 70px -30px rgba(0,0,0,.35);padding:8px;display:none;flex-direction:column}
+.dd-p::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.dd.open .dd-p,.dd:hover .dd-p,.dd:focus-within .dd-p{display:flex}
+.dd-p a{display:flex;flex-direction:column;padding:10px 14px;border-radius:12px;color:var(--ink)}.dd-p a:hover{background:#f6f0e6}
+.dd-p a b{font-weight:500;font-size:.92rem}.dd-p a span{font-size:.8rem;color:var(--mute)}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:wght@400..700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:wght@400..700&display=swap"></noscript>
 </head>
@@ -894,7 +901,7 @@ html:not(.js) .pc-step{display:flex}html:not(.js) .pc-top{display:none}
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Morfye, accueil"><svg><use href="#mk"/></svg>Morfye</a>
     <nav aria-label="Navigation principale">
-      <a href="#services">Services</a><a href="#pour-qui">Pour qui</a><a href="#methode">Méthode</a><a href="#faq">FAQ</a>
+      <div class="dd"><button type="button" class="dd-b" aria-expanded="false" aria-controls="dd-p">Services <span aria-hidden="true">▾</span></button><div class="dd-p" id="dd-p"><a href="/creation-site-internet"><b>Création de site internet</b><span>Sur mesure, rapide sur téléphone</span></a><a href="/referencement-seo-geo"><b>Référencement SEO et GEO</b><span>Google et assistants IA</span></a><a href="/hebergement-maintenance"><b>Hébergement et maintenance</b><span>Domaine, sécurité, mises à jour</span></a><a href="/google-ads"><b>Campagnes Google Ads</b><span>Des visites rapides</span></a><a href="/agence-web-bruxelles"><b>Agence web à Bruxelles</b><span>Notre base, partout en Belgique</span></a><a href="/audit-seo-gratuit"><b>Audit SEO gratuit</b><span>Où en êtes-vous ?</span></a></div></div><a href="#pour-qui">Pour qui</a><a href="#methode">Méthode</a><a href="#faq">FAQ</a>
     </nav>
     <a class="btn" href="#contact" data-audit>Audit gratuit <span class="ar">→</span></a>
   </div>
@@ -1018,6 +1025,7 @@ html:not(.js) .pc-step{display:flex}html:not(.js) .pc-top{display:none}
 <div class="mob"><i class="b tb"></i><i class="b pic"></i><i class="b k1"></i><i class="b k2"></i><i class="b kb"></i></div></div>
   <h3><a class="tile-h" href="/creation-site-internet">Création de site internet en Belgique</a></h3>
   <p>Sur mesure, rapide sur téléphone et pensé pour Google dès le départ.</p>
+  <a class="tile-link tile-learn" href="/creation-site-internet">En savoir plus <span aria-hidden="true">→</span></a>
   <a class="tile-link" href="#contact" data-projet="site">En parler <span aria-hidden="true">→</span></a>
 </article>
 <article class="tile t2" id="referencement-seo">
@@ -1026,12 +1034,14 @@ html:not(.js) .pc-step{display:flex}html:not(.js) .pc-top{display:none}
 </div></div>
   <h3><a class="tile-h" href="/referencement-seo-geo">Référencement simple et expliqué</a></h3>
   <p>Des actions claires et suivies pour être trouvé sur Google.</p>
+  <a class="tile-link tile-learn" href="/referencement-seo-geo">En savoir plus <span aria-hidden="true">→</span></a>
   <a class="tile-link" href="#contact" data-projet="seo">En parler <span aria-hidden="true">→</span></a>
 </article>
 <article class="tile t3">
   <div class="stage" aria-hidden="true"><ul class="care"><li><span></span>Sauvegarde</li><li><span></span>Mises à jour</li><li><span></span>Sécurité</li><li><span></span>Site en ligne</li></ul></div>
   <h3><a class="tile-h" href="/hebergement-maintenance">Hébergement &amp; maintenance</a></h3>
   <p>Nom de domaine, hébergement sécurisé et mises à jour.</p>
+  <a class="tile-link tile-learn" href="/hebergement-maintenance">En savoir plus <span aria-hidden="true">→</span></a>
   <a class="tile-link" href="#contact">En parler <span aria-hidden="true">→</span></a>
 </article>
 <article class="tile t4">
@@ -1040,6 +1050,7 @@ html:not(.js) .pc-step{display:flex}html:not(.js) .pc-top{display:none}
 <div class="call"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1v3.4c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg><span>Appel entrant</span></div></div></div>
   <h3><a class="tile-h" href="/google-ads">Campagnes Google Ads</a></h3>
   <p>Des visites rapides, en complément du référencement.</p>
+  <a class="tile-link tile-learn" href="/google-ads">En savoir plus <span aria-hidden="true">→</span></a>
   <a class="tile-link" href="#contact" data-projet="ads">En parler <span aria-hidden="true">→</span></a>
 </article>
     </div>
@@ -1778,5 +1789,6 @@ go(0);
 })();
 </script>
 
+<script>(function(){var d=document.querySelector('.dd');if(!d)return;var b=d.querySelector('.dd-b');b.addEventListener('click',function(){var o=d.classList.toggle('open');b.setAttribute('aria-expanded',o)});document.addEventListener('click',function(e){if(!d.contains(e.target)){d.classList.remove('open');b.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',function(e){if(e.key==='Escape'){d.classList.remove('open');b.setAttribute('aria-expanded','false')}})})();</script>
 </body>
 </html>
