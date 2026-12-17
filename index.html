@@ -1267,7 +1267,7 @@ html:not(.js) .pc-step{display:flex}html:not(.js) .pc-top{display:none}
       </div>
       <div class="socials"><a href="https://www.linkedin.com/company/morfye">LinkedIn</a><a href="https://www.instagram.com/morfye_webdesign/">Instagram</a></div>
     </div>
-    <form class="pc-card" id="form" action="https://formspree.io/f/xyzlgpjd" method="POST" novalidate>
+    <form class="pc-card" id="form" action="https://morfye-crm.vercel.app/api/contact" data-fallback="https://formspree.io/f/xyzlgpjd" method="POST" novalidate>
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
       <div class="pc-top">
         <div class="pc-bar" aria-hidden="true"><i></i></div>
@@ -1289,7 +1289,7 @@ html:not(.js) .pc-step{display:flex}html:not(.js) .pc-top{display:none}
         <label class="pc-l" for="f-m">Un mot de plus ? (facultatif)</label><textarea id="f-m" name="message"></textarea>
         <button class="pc-send" type="submit">Envoyer ma demande <span aria-hidden="true">→</span></button>
         <p class="pc-ok" role="status"></p>
-        <p class="pc-legal">Vos données servent uniquement à répondre à votre demande. Le formulaire est transmis par Formspree. <a href="/confidentialite">Politique de confidentialité</a></p>
+        <p class="pc-legal">Vos données servent uniquement à répondre à votre demande. Le formulaire est transmis par notre serveur et envoyé par e-mail (Resend). <a href="/confidentialite">Politique de confidentialité</a></p>
       </fieldset>
       <button type="button" class="pc-back" hidden>← Retour</button>
       <div class="pc-done" hidden tabindex="-1">
@@ -1744,7 +1744,9 @@ form.addEventListener('submit',async e=>{e.preventDefault();
  try{
   /* the local concept points at about:blank: nothing is sent there, and it says so */
   if(form.action.startsWith('about:')){await new Promise(r=>setTimeout(r,500));form.dataset.preview='1'}
-  else{const r=await fetch(form.action,{method:'POST',body:fd,headers:{Accept:'application/json'}});if(!r.ok)throw 0;window.mfTrack&&mfTrack('generate_lead',{projet:form.projet.value})}
+  else{const send=u=>fetch(u,{method:'POST',body:fd,headers:{Accept:'application/json'}});
+   let r;try{r=await send(form.action);if(!r.ok)throw 0}catch(_){r=await send(form.dataset.fallback);if(!r.ok)throw 0}
+   window.mfTrack&&mfTrack('generate_lead',{projet:form.projet.value})}
   steps.forEach(s=>s.classList.remove('pc-on'));back.hidden=true;form.querySelector('.pc-top').hidden=true;
   form.querySelector('.pc-sum').textContent=[label('projet'),label('metier'),label('delai')].filter(Boolean).join(' · ')+(form.dataset.preview?' (aperçu : rien n\u2019a été envoyé)':'');
   done.hidden=false;done.focus({preventScroll:true});form.reset()
