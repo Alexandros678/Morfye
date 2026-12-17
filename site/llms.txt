@@ -1,23 +1,24 @@
 # Morfye
 
-> Morfye est une agence belge de création de sites internet et de référencement (SEO) pour les PME, les startups, les indépendants et les particuliers.
+> Morfye est une agence belge basée à Bruxelles : création de sites internet, référencement SEO et GEO (être trouvé sur Google et cité par les assistants IA), hébergement et campagnes Google Ads pour les PME, startups, indépendants et particuliers en Belgique.
 
 ## Services
-- Création de site internet sur mesure, rapide sur téléphone et pensé pour Google dès le départ
-- Référencement (SEO) simple et expliqué
-- Hébergement et maintenance : nom de domaine, hébergement sécurisé, mises à jour
-- Campagnes Google Ads
+- [Création de site internet](https://morfye.com/creation-site-internet): Sites sur mesure, rapides sur téléphone et pensés pour Google dès le départ.
+- [Référencement SEO et GEO](https://morfye.com/referencement-seo-geo): Être trouvé sur Google et cité par les assistants IA.
+- [Hébergement et maintenance](https://morfye.com/hebergement-maintenance): Nom de domaine, hébergement sécurisé, sauvegardes et mises à jour.
+- [Campagnes Google Ads](https://morfye.com/google-ads): Des visites rapides, en complément du référencement.
+- [Audit SEO gratuit](https://morfye.com/audit-seo-gratuit): où en est votre entreprise sur Google et dans les réponses des IA, expliqué simplement, sans engagement.
+- [Agence web à Bruxelles](https://morfye.com/agence-web-bruxelles): notre base, et les zones couvertes en Belgique.
 
-## Zones
-Bruxelles, Brabant wallon, Liège, Namur, Charleroi, Flandre (Anvers, Gand) et le reste de la Belgique.
+## À savoir
+- Zones : Bruxelles, Brabant wallon (Wavre, Nivelles, Louvain-la-Neuve), Liège, Namur, Charleroi, Flandre (Anvers, Gand, Bruges, Louvain, Hasselt) et le reste de la Belgique.
+- Prix : chaque projet reçoit un devis gratuit et détaillé, sans frais cachés. Le prix dépend du nombre de pages, des fonctionnalités et du référencement souhaité.
+- Garantie : personne ne peut garantir la première place sur Google ni une recommandation par ChatGPT ; Morfye met en place tout ce qui aide à être trouvé et montre les progrès.
 
 ## Questions fréquentes
-- Pourquoi mon entreprise n'apparaît pas sur Google ? Souvent parce que le site ne dit pas clairement votre métier et votre ville, qu'il est lent sur téléphone ou que votre fiche Google n'est pas à jour. Notre audit gratuit regarde où vous en êtes et vous dit simplement ce qui peut être amélioré, sans engagement.
-- Combien coûte un site internet pour une petite entreprise ? Le prix dépend du nombre de pages, des fonctionnalités et du référencement souhaité. Chaque projet reçoit un devis gratuit et détaillé, sans frais cachés.
-- Combien de temps pour avoir mon site en ligne ? Cela dépend de la taille du projet et de la rapidité des échanges. Le calendrier est fixé avec vous au début du projet, puis suivi étape par étape.
-- ChatGPT peut-il recommander mon commerce ? Personne ne peut le garantir. Ce que nous pouvons faire : un site clair, les mêmes informations sur vous partout en ligne et des réponses simples aux questions de vos clients, que les assistants IA lisent facilement.
-- Pouvez-vous me garantir la première place sur Google ? Non, et personne ne le peut honnêtement. Le classement dépend de la concurrence et des choix de Google. Nous mettons en place tout ce qui aide votre site à être trouvé, et nous vous montrons les progrès.
-- Et après la mise en ligne, qui s'occupe de tout ? Nous. Pas besoin d'être technique : nous nous occupons du nom de domaine, de l'hébergement sécurisé et des mises à jour, et nous vous montrons les progrès en mots simples.
+- Pourquoi mon entreprise n'apparaît pas sur Google ? Souvent parce que le site ne dit pas clairement votre métier et votre ville, qu'il est lent sur téléphone ou que votre fiche Google n'est pas à jour. L'audit gratuit regarde où vous en êtes.
+- Quelle différence entre SEO et GEO ? Le SEO vise les résultats de Google, le GEO vise les réponses des assistants IA (ChatGPT, Perplexity, Gemini).
+- Et après la mise en ligne, qui s'occupe de tout ? Morfye : nom de domaine, hébergement sécurisé et mises à jour.
 
 ## Contact
 - Site : https://morfye.com/
