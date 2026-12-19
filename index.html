@@ -880,12 +880,17 @@ html:not(.js) .pc-step{display:flex}html:not(.js) .pc-top{display:none}
 .tile-h{color:inherit;text-decoration:none}.tile-h:hover{text-decoration:underline;text-underline-offset:.18em}
 .more-pages{margin-top:22px;font-size:.95rem;color:var(--soft)}.more-pages a{color:var(--ink)}
 .tile-learn{margin-bottom:0;background:none;color:var(--ink)}.tile-learn span{color:var(--or-ink)}.tile-learn:hover{text-decoration:underline;text-underline-offset:.2em}.tile-learn+.tile-link{margin-top:0}
-.dd{position:relative}.dd-b{font:inherit;font-size:.9rem;color:var(--soft);background:none;border:0;cursor:pointer;padding:6px 0}.dd-b:hover,.dd.open .dd-b{color:var(--ink)}
-.dd-p{position:absolute;top:100%;left:-18px;min-width:290px;margin-top:10px;background:#fffdf9;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 70px -30px rgba(0,0,0,.35);padding:8px;display:none;flex-direction:column}
-.dd-p::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
-.dd.open .dd-p,.dd:hover .dd-p,.dd:focus-within .dd-p{display:flex}
-.dd-p a{display:flex;flex-direction:column;padding:10px 14px;border-radius:12px;color:var(--ink)}.dd-p a:hover{background:#f6f0e6}
-.dd-p a b{font-weight:500;font-size:.92rem}.dd-p a span{font-size:.8rem;color:var(--mute)}
+.dd-b{font:inherit;font-size:.9rem;color:var(--soft);background:none;border:0;cursor:pointer;padding:6px 0}.dd-b:hover,.dd.open .dd-b{color:var(--ink)}
+.nav .wrap{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+.nav .wrap>.logo{justify-self:start}.nav .wrap>.btn{justify-self:end}
+.nav nav{align-self:stretch;align-items:center;justify-content:center}
+.dd{position:static;align-self:stretch;display:flex;align-items:center}
+.dd-p{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:min(620px,100%);grid-template-columns:1fr 1fr;gap:4px;background:#fffdf9;border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 70px -30px rgba(0,0,0,.35);padding:10px;display:none}
+.dd.open .dd-p,.dd:hover .dd-p,.dd:focus-within .dd-p{display:grid}
+.dd-p a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:2px;min-height:76px;padding:12px 14px;border-radius:14px;color:var(--ink);text-decoration:none;line-height:1.35}
+.dd-p a:hover,.dd-p a:focus-visible,.dd-p a[aria-current]{background:#f6f0e6}
+.dd-p a b{font-weight:600;font-size:.93rem}.dd-p a span{font-size:.8rem;color:var(--mute)}
+@media(max-width:860px){.nav .wrap{display:flex;justify-content:space-between}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:wght@400..700&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Figtree:wght@400..700&display=swap"></noscript>
 </head>
